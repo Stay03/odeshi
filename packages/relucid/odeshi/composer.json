@@ -1,0 +1,62 @@
+{
+    "name": "relucid/odeshi",
+    "description": "AI security watchdog - Detect and block prompt injection, jailbreaks, and PII exposure before they reach your AI providers",
+    "keywords": [
+        "laravel",
+        "ai",
+        "security",
+        "prompt-injection",
+        "jailbreak",
+        "pii",
+        "openrouter",
+        "llm",
+        "watchdog"
+    ],
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Relucid",
+            "email": "hello@relucid.com"
+        }
+    ],
+    "require": {
+        "php": "^8.2",
+        "illuminate/support": "^12.0",
+        "illuminate/database": "^12.0",
+        "illuminate/http": "^12.0",
+        "illuminate/notifications": "^12.0"
+    },
+    "require-dev": {
+        "orchestra/testbench": "^10.0",
+        "pestphp/pest": "^3.8",
+        "pestphp/pest-plugin-laravel": "^3.2"
+    },
+    "autoload": {
+        "psr-4": {
+            "Relucid\\Odeshi\\": "src/"
+        }
+    },
+    "autoload-dev": {
+        "psr-4": {
+            "Relucid\\Odeshi\\Tests\\": "tests/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Relucid\\Odeshi\\OdeshiServiceProvider"
+            ],
+            "aliases": {
+                "Odeshi": "Relucid\\Odeshi\\Facades\\Odeshi"
+            }
+        }
+    },
+    "config": {
+        "sort-packages": true,
+        "allow-plugins": {
+            "pestphp/pest-plugin": true
+        }
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true
+}
